@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.53.4](https://github.com/emu198x/esp-at-modem/releases/tag/emu198x-esp-at-modem-v0.53.4) - 2026-12-17
+
+### Changed
+
+- The crate now lives in https://github.com/emu198x/esp-at-modem, and its
+  crates.io links say so. No code changes.
+
+## 0.53.3 and earlier
+
 ### Added
 
 - Extracted from `runtime-commodore-vic-20` so any machine with a bit-banged
