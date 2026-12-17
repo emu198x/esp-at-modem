@@ -28,8 +28,8 @@ An interface shape alone neither proves accuracy nor justifies a rewrite.
   year, and page or section. Never cite a path into the private reference
   library, and never another emulator's code.
 - Record a hardware finding beside the code it describes. Unresolved: an issue
-  on `emu198x/emu198x` with this repository's `chip:` label, and a line under
-  Uncertainties in the README that links it. Settled: the test that pins it,
+  on `emu198x/emu198x`, and a line under Uncertainties in the README that links
+  it. Settled: the test that pins it,
   with the published source in its header; where sources disagree, a README
   line saying which one the crate follows. Too long for either: a page in
   `docs/`, linked from the README. A rule that binds how this repository is
